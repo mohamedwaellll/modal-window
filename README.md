@@ -1,7 +1,7 @@
 # Modal Window
 
-[Live Demo](https://your-username.github.io/modal-window/)
-[Modal window demo](modal.png)
+[Live Demo](https://mohamedwaellll.github.io/modal-window/)
+![Modal window demo](modal.png)
 
 A small modal-window project built with HTML, CSS, and vanilla JavaScript — made to practise DOM selection, event listeners, CSS classes, and keyboard events.
 
